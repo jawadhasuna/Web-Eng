@@ -129,11 +129,11 @@
   }
 
   .nav-link {
-    color: darkgreen;
+    color: light-dark(darkgreen, lightgreen);
   }
 
   a[aria-current="location"] {
-    color: crimson;
+    color: light-dark(crimson, lightcoral);
   }
 
   nav ul {
