@@ -5,6 +5,9 @@ module.exports = [
       "public/assign1/q2/**/*.js",
       "public/lab4/main.js",
       "public/lab4/utils.js",
+      "public/lab5/main.js",
+      "public/lab5/utils.js",
+      "public/lab5/feedback.js",
     ],
     languageOptions: {
       ecmaVersion: "latest",
@@ -19,7 +22,6 @@ module.exports = [
         URL: "readonly",
         AbortController: "readonly",
         navigation: "readonly",
-        $: "readonly",
       },
     },
     rules: {
@@ -34,6 +36,9 @@ module.exports = [
       "public/assign1/q2/**/*.js",
       "public/lab4/main.js",
       "public/lab4/utils.js",
+      "public/lab5/main.js",
+      "public/lab5/utils.js",
+      "public/lab5/feedback.js",
     ],
     languageOptions: {
       ecmaVersion: "latest",

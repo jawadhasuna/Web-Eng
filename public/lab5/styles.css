@@ -29,6 +29,7 @@
       var(--color-accent)
     );
     --color-border: color-mix(in oklch, var(--color-text) 55%, var(--color-bg));
+    --color-error: light-dark(oklch(45% 0.2 25), oklch(75% 0.15 25));
   }
 
   body {
@@ -153,6 +154,15 @@
     border: 1px solid #ccc;
     padding: 8px 12px;
     text-align: left;
+  }
+
+  .error {
+    display: block;
+    color: var(--color-error);
+  }
+
+  input[aria-invalid="true"] {
+    border-color: var(--color-error);
   }
 
   tr.selected th,
