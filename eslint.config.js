@@ -19,6 +19,7 @@ module.exports = [
         URL: "readonly",
         AbortController: "readonly",
         navigation: "readonly",
+        $: "readonly",
       },
     },
     rules: {
