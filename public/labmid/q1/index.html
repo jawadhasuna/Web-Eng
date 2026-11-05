@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sports Gala Trials Booking</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Sports Gala Trials Booking</h1>
+      <nav>
+        <a href="#trials">Trials</a>
+        <a href="#booking">Book a Slot</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="layout">
+      <section class="trials-panel">
+      <h2 id="trials">Available Trials</h2>
+      <table>
+        <caption>Weekly sports trials schedule</caption>
+        <thead>
+          <tr>
+            <th scope="col">Sport</th>
+            <th scope="col">Day</th>
+            <th scope="col">Ground</th>
+            <th scope="col">Slots</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Cricket Trials</td>
+            <td>Thursday</td>
+            <td>Main Ground</td>
+            <td>30</td>
+          </tr>
+          <tr>
+            <td>Badminton Trials</td>
+            <td>Friday</td>
+            <td>Indoor Hall</td>
+            <td>16</td>
+          </tr>
+          <tr>
+            <td>Athletics Trials</td>
+            <td>Saturday</td>
+            <td>Track Field</td>
+            <td>60</td>
+          </tr>
+        </tbody>
+      </table>
+      </section>
+
+      <section class="booking-panel">
+      <h2 id="booking">Book Your Slot</h2>
+      <form id="booking-form">
+        <div class="field">
+          <label for="full-name">Full Name</label>
+          <input type="text" id="full-name" name="fullName" />
+          <span class="error" id="full-name-error"></span>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" />
+          <span class="error" id="email-error"></span>
+        </div>
+
+        <div class="field">
+          <label for="sport">Sport</label>
+          <select id="sport" name="sport">
+            <option value="">Select a sport</option>
+            <option value="Cricket Trials">Cricket Trials</option>
+            <option value="Badminton Trials">Badminton Trials</option>
+            <option value="Athletics Trials">Athletics Trials</option>
+          </select>
+          <span class="error" id="sport-error"></span>
+        </div>
+
+        <button type="submit">Book Slot</button>
+
+        <p id="booking-status" role="status"></p>
+      </form>
+      </section>
+      </div>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 University Sports Office</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

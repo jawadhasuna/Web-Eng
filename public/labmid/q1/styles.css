@@ -1,0 +1,77 @@
+:root {
+  --color-bg: #f4f6fb;
+  --color-text: #1b222b;
+  --color-accent: #0b5fff;
+  --color-border: #ccc;
+}
+
+body {
+  font-family: sans-serif;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  margin: 0;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--color-accent);
+  color: white;
+  padding: 1rem 1.5rem;
+}
+
+header nav a {
+  color: white;
+  margin-left: 1rem;
+}
+
+main {
+  padding: 1.5rem;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+}
+
+@media (max-width: 700px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+table {
+  border-collapse: collapse;
+  margin-top: 1rem;
+  width: 100%;
+}
+
+caption {
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  text-align: left;
+}
+
+th,
+td {
+  border: 1px solid #333;
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+
+thead th {
+  background-color: #f0f0f0;
+}
+
+.error {
+  display: block;
+  color: #c0392b;
+  font-size: 0.85rem;
+}
+
+#booking-status {
+  font-weight: bold;
+  color: #1b7a3d;
+}
